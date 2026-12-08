@@ -6,6 +6,9 @@
 
 Entry for the make.fun bounty `u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff`. `main.py` (Python 3) writes the data2 one-liner to `/output/entry.txt`.
 
+The joke keeps a flat agent voice: data was taken, so everything became the sequel.
+No setup is needed, because the reasoning sounds certain from the first word.
+
 ## License
 
 MIT — see `LICENSE`.
